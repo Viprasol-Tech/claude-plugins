@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, twelve free plugins, 170 skills for trading, fintech, India Stack, voice agents and video." width="100%">
+<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, thirteen free plugins, 176 skills for trading, fintech, India Stack, voice agents, video and audio." width="100%">
 
 ### Every free Claude Code plugin from Viprasol, in one marketplace
 
@@ -9,7 +9,7 @@ Add the marketplace once, then install only the plugins you need.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-25342f?style=for-the-badge)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-marketplace-d97757?style=for-the-badge)](https://code.claude.com/docs/en/plugins/create-marketplace)
-[![Plugins](https://img.shields.io/badge/plugins-12-765820?style=for-the-badge)](#-plugins)
+[![Plugins](https://img.shields.io/badge/plugins-13-765820?style=for-the-badge)](#-plugins)
 [![CI](https://img.shields.io/github/actions/workflow/status/Viprasol-Tech/claude-plugins/ci.yml?branch=main&style=for-the-badge&label=links)](https://github.com/Viprasol-Tech/claude-plugins/actions/workflows/ci.yml)
 
 </div>
@@ -37,6 +37,7 @@ claude plugin install fintech-studio@viprasol
 claude plugin install india-stack@viprasol
 claude plugin install voice-agents@viprasol
 claude plugin install video-studio@viprasol
+claude plugin install audio-studio@viprasol
 ```
 
 Skills load automatically when your request matches, or call one directly as
@@ -59,6 +60,7 @@ Skills load automatically when your request matches, or call one directly as
 | 🇮🇳 **`india-stack`** | 7 | UPI, GST invoicing, GSTIN / PAN / Aadhaar validation, Aadhaar eKYC, Account Aggregator, RBI payment rules, DPDP | [claude-india-stack-skills](https://github.com/Viprasol-Tech/claude-india-stack-skills) |
 | 🎙️ **`voice-agents`** | 7 | Voice agent architecture, telephony, voice prompting, latency, testing, calling compliance, audio formats | [claude-voice-agent-skills](https://github.com/Viprasol-Tech/claude-voice-agent-skills) |
 | 🎬 **`video-studio`** | 95 | A full video editor: director, 42 genre skills, 46 style skins, finishing and delivery | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) |
+| 🎧 **`audio-studio`** | 6 | Podcast and voice audio: clean-up, loudness for Apple Podcasts / ACX / EBU, Whisper transcripts, multitrack interviews, ACX audiobooks, chapters | [claude-audio-editing-skills](https://github.com/Viprasol-Tech/claude-audio-editing-skills) |
 
 Each plugin lives in its own repository with its own tests, changelog and
 issues. This repository only lists them: the marketplace installs each

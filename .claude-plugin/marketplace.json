@@ -150,6 +150,18 @@
         "path": "plugins/video-studio",
         "ref": "main"
       }
+    },
+    {
+      "name": "audio-studio",
+      "description": "Podcast and voice audio with free, local tools: voice clean-up, two-pass loudness to Apple Podcasts / ACX / EBU targets, Whisper transcripts and captions, multitrack interviews, ACX audiobooks, chapters.",
+      "category": "productivity",
+      "homepage": "https://github.com/Viprasol-Tech/claude-audio-editing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-audio-editing-skills",
+        "path": "plugins/audio-studio",
+        "ref": "main"
+      }
     }
   ]
 }
