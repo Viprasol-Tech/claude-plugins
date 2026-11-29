@@ -162,6 +162,18 @@
         "path": "plugins/audio-studio",
         "ref": "main"
       }
+    },
+    {
+      "name": "prediction-markets",
+      "description": "Kalshi and Polymarket bots done right for the 2026 APIs: signing and V2 orders, Polymarket CLOB auth, pUSD and the new SDK, fees, EV, Kelly and cross-venue arbitrage, order books, market making, resolution and access rules.",
+      "category": "development",
+      "homepage": "https://github.com/Viprasol-Tech/claude-prediction-market-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-prediction-market-skills",
+        "path": "plugins/prediction-markets",
+        "ref": "main"
+      }
     }
   ]
 }
