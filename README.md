@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, fifteen free plugins, 189 skills for trading, backtesting, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
+<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, sixteen free plugins, 195 skills for trading, backtesting, broker APIs, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
 
 ### Every free Claude Code plugin from Viprasol, in one marketplace
 
@@ -9,7 +9,7 @@ Add the marketplace once, then install only the plugins you need.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-25342f?style=for-the-badge)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-marketplace-d97757?style=for-the-badge)](https://code.claude.com/docs/en/plugins/create-marketplace)
-[![Plugins](https://img.shields.io/badge/plugins-15-765820?style=for-the-badge)](#-plugins)
+[![Plugins](https://img.shields.io/badge/plugins-16-765820?style=for-the-badge)](#-plugins)
 [![CI](https://img.shields.io/github/actions/workflow/status/Viprasol-Tech/claude-plugins/ci.yml?branch=main&style=for-the-badge&label=links)](https://github.com/Viprasol-Tech/claude-plugins/actions/workflows/ci.yml)
 
 </div>
@@ -29,6 +29,7 @@ claude plugin install trading-studio@viprasol
 claude plugin install agent-trading-guard@viprasol
 claude plugin install ml-trading-lab@viprasol
 claude plugin install backtest-lab@viprasol
+claude plugin install broker-apis@viprasol
 claude plugin install prediction-markets@viprasol
 claude plugin install tradingview-automation@viprasol
 claude plugin install options-desk@viprasol
@@ -54,6 +55,7 @@ Skills load automatically when your request matches, or call one directly as
 | 🤖 **`agent-trading-guard`** | 6 | LLM trading agents that can't blow up an account: deterministic order gate, prompt-injection defence, backtest leakage audit, safe broker MCP servers, audit trails | [claude-ai-trading-agent-skills](https://github.com/Viprasol-Tech/claude-ai-trading-agent-skills) |
 | 🧠 **`ml-trading-lab`** | 6 | Machine learning for trading without leakage: triple-barrier labels, purged cross-validation, leakage-free features, deflated Sharpe, bet sizing | [claude-ml-trading-skills](https://github.com/Viprasol-Tech/claude-ml-trading-skills) |
 | 🧪 **`backtest-lab`** | 7 | Python backtests you can trust: backtesting.py, vectorbt, backtrader and NautilusTrader fill timing and defaults, realistic costs, consistent metrics | [claude-backtesting-skills](https://github.com/Viprasol-Tech/claude-backtesting-skills) |
+| 🔌 **`broker-apis`** | 6 | Interactive Brokers (TWS and Web API), Alpaca and Schwab for 2026: logins and tokens, order rules, rate limits, order reconciliation | [claude-broker-api-skills](https://github.com/Viprasol-Tech/claude-broker-api-skills) |
 | 🎯 **`prediction-markets`** | 6 | Kalshi and Polymarket bots for the 2026 APIs: request signing and V2 orders, CLOB auth and pUSD, fees, EV, Kelly and cross-venue arbitrage, order books, market making, resolution rules | [claude-prediction-market-skills](https://github.com/Viprasol-Tech/claude-prediction-market-skills) |
 | 🔔 **`tradingview-automation`** | 6 | TradingView alerts and webhooks, signal-to-order workers, Zerodha / Angel One / Dhan / Upstox under SEBI's 2026 algo rules, MT5 and crypto bridges, TradingView charts | [claude-tradingview-automation-skills](https://github.com/Viprasol-Tech/claude-tradingview-automation-skills) |
 | 🧮 **`options-desk`** | 6 | Option pricing, Greeks and IV, exact multi-leg payoffs, chain data, spread orders on IBKR / Alpaca / Tradier / Kite, NSE & SEBI F&O rules, options backtests | [claude-options-trading-skills](https://github.com/Viprasol-Tech/claude-options-trading-skills) |

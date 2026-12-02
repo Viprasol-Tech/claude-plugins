@@ -186,6 +186,18 @@
         "path": "plugins/backtest-lab",
         "ref": "main"
       }
+    },
+    {
+      "name": "broker-apis",
+      "description": "Connect trading bots to Interactive Brokers (TWS and Web API), Alpaca and Schwab as they work in late 2026: logins and tokens, order rules, rate limits with a pacing planner, and order reconciliation.",
+      "category": "development",
+      "homepage": "https://github.com/Viprasol-Tech/claude-broker-api-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-broker-api-skills",
+        "path": "plugins/broker-apis",
+        "ref": "main"
+      }
     }
   ]
 }
