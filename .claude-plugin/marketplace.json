@@ -198,6 +198,18 @@
         "path": "plugins/broker-apis",
         "ref": "main"
       }
+    },
+    {
+      "name": "telegram-bots",
+      "description": "Telegram bots and Mini Apps on Bot API 10.5: webhooks with secret tokens, aiogram / python-telegram-bot / grammY, MarkdownV2 and UTF-16 limits, broadcasts within flood limits, initData validation and Stars payments, security.",
+      "category": "development",
+      "homepage": "https://github.com/Viprasol-Tech/claude-telegram-bot-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-telegram-bot-skills",
+        "path": "plugins/telegram-bots",
+        "ref": "main"
+      }
     }
   ]
 }
