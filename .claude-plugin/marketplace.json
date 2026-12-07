@@ -210,6 +210,18 @@
         "path": "plugins/telegram-bots",
         "ref": "main"
       }
+    },
+    {
+      "name": "whatsapp-business",
+      "description": "The official WhatsApp Business Platform as of December 2026: Cloud API setup and limits, the 24-hour window and per-message pricing (incl. Oct 2026 changes), templates that get approved, signed webhooks, interactive messages and Flows, and why unofficial libraries get numbers banned.",
+      "category": "development",
+      "homepage": "https://github.com/Viprasol-Tech/claude-whatsapp-business-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-whatsapp-business-skills",
+        "path": "plugins/whatsapp-business",
+        "ref": "main"
+      }
     }
   ]
 }

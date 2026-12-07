@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, seventeen free plugins, 201 skills for trading, backtesting, broker APIs, Telegram bots, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
+<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, eighteen free plugins, 207 skills for trading, backtesting, broker APIs, Telegram and WhatsApp bots, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
 
 ### Every free Claude Code plugin from Viprasol, in one marketplace
 
@@ -9,7 +9,7 @@ Add the marketplace once, then install only the plugins you need.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-25342f?style=for-the-badge)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-marketplace-d97757?style=for-the-badge)](https://code.claude.com/docs/en/plugins/create-marketplace)
-[![Plugins](https://img.shields.io/badge/plugins-17-765820?style=for-the-badge)](#-plugins)
+[![Plugins](https://img.shields.io/badge/plugins-18-765820?style=for-the-badge)](#-plugins)
 [![CI](https://img.shields.io/github/actions/workflow/status/Viprasol-Tech/claude-plugins/ci.yml?branch=main&style=for-the-badge&label=links)](https://github.com/Viprasol-Tech/claude-plugins/actions/workflows/ci.yml)
 
 </div>
@@ -40,6 +40,7 @@ claude plugin install fintech-studio@viprasol
 claude plugin install india-stack@viprasol
 claude plugin install voice-agents@viprasol
 claude plugin install telegram-bots@viprasol
+claude plugin install whatsapp-business@viprasol
 claude plugin install video-studio@viprasol
 claude plugin install audio-studio@viprasol
 ```
@@ -67,6 +68,7 @@ Skills load automatically when your request matches, or call one directly as
 | 🇮🇳 **`india-stack`** | 7 | UPI, GST invoicing, GSTIN / PAN / Aadhaar validation, Aadhaar eKYC, Account Aggregator, RBI payment rules, DPDP | [claude-india-stack-skills](https://github.com/Viprasol-Tech/claude-india-stack-skills) |
 | 🎙️ **`voice-agents`** | 7 | Voice agent architecture, telephony, voice prompting, latency, testing, calling compliance, audio formats | [claude-voice-agent-skills](https://github.com/Viprasol-Tech/claude-voice-agent-skills) |
 | ✈️ **`telegram-bots`** | 6 | Telegram bots and Mini Apps on Bot API 10.5: webhooks, frameworks, MarkdownV2 and limits, broadcasts, initData and Stars payments, security | [claude-telegram-bot-skills](https://github.com/Viprasol-Tech/claude-telegram-bot-skills) |
+| 💚 **`whatsapp-business`** | 6 | The official WhatsApp Business Platform: Cloud API, 24-hour window and pricing, templates, signed webhooks, Flows, official vs unofficial | [claude-whatsapp-business-skills](https://github.com/Viprasol-Tech/claude-whatsapp-business-skills) |
 | 🎬 **`video-studio`** | 95 | A full video editor: director, 42 genre skills, 46 style skins, finishing and delivery | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) |
 | 🎧 **`audio-studio`** | 6 | Podcast and voice audio: clean-up, loudness for Apple Podcasts / ACX / EBU, Whisper transcripts, multitrack interviews, ACX audiobooks, chapters | [claude-audio-editing-skills](https://github.com/Viprasol-Tech/claude-audio-editing-skills) |
 
