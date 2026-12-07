@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, eighteen free plugins, 207 skills for trading, backtesting, broker APIs, Telegram and WhatsApp bots, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
+<img src=".github/social-preview.png" alt="Viprasol Claude Code plugins: one marketplace, nineteen free plugins, 213 skills for trading, backtesting, broker APIs, Telegram and WhatsApp bots, prediction markets, fintech, India Stack, voice agents, video and audio." width="100%">
 
 ### Every free Claude Code plugin from Viprasol, in one marketplace
 
@@ -9,7 +9,7 @@ Add the marketplace once, then install only the plugins you need.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-25342f?style=for-the-badge)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-marketplace-d97757?style=for-the-badge)](https://code.claude.com/docs/en/plugins/create-marketplace)
-[![Plugins](https://img.shields.io/badge/plugins-18-765820?style=for-the-badge)](#-plugins)
+[![Plugins](https://img.shields.io/badge/plugins-19-765820?style=for-the-badge)](#-plugins)
 [![CI](https://img.shields.io/github/actions/workflow/status/Viprasol-Tech/claude-plugins/ci.yml?branch=main&style=for-the-badge&label=links)](https://github.com/Viprasol-Tech/claude-plugins/actions/workflows/ci.yml)
 
 </div>
@@ -36,6 +36,7 @@ claude plugin install options-desk@viprasol
 claude plugin install prop-firm-guard@viprasol
 claude plugin install market-data@viprasol
 claude plugin install crypto-bots@viprasol
+claude plugin install freqtrade-lab@viprasol
 claude plugin install fintech-studio@viprasol
 claude plugin install india-stack@viprasol
 claude plugin install voice-agents@viprasol
@@ -64,6 +65,7 @@ Skills load automatically when your request matches, or call one directly as
 | 🛡️ **`prop-firm-guard`** | 6 | Prop-firm drawdown rules computed like FTMO, FundedNext, The5ers, FundingPips, Topstep and Apex do, challenge pass odds, MT5 equity guard EA, futures trailing-drawdown guards | [claude-prop-firm-skills](https://github.com/Viprasol-Tech/claude-prop-firm-skills) |
 | 📊 **`market-data`** | 6 | Split and dividend adjustment, data quality checks, bar building, exchange calendars, timestamps, Parquet/DuckDB storage | [claude-market-data-skills](https://github.com/Viprasol-Tech/claude-market-data-skills) |
 | 🪙 **`crypto-bots`** | 7 | Binance / Bybit / OKX signing, tick and lot filters, rate limits, order book sync, order lifecycle, perps liquidation maths, Hyperliquid and Solana | [claude-crypto-bot-skills](https://github.com/Viprasol-Tech/claude-crypto-bot-skills) |
+| 🤖 **`freqtrade-lab`** | 6 | Freqtrade bots on 2026.11: safe configs, interface v3 strategies without lookahead bias, callbacks and DCA, backtesting, bias checks and hyperopt, FreqAI, and a secure live bot | [claude-freqtrade-skills](https://github.com/Viprasol-Tech/claude-freqtrade-skills) |
 | 💳 **`fintech-studio`** | 8 | Money maths, double-entry ledgers, Stripe / Razorpay / PayPal / Adyen, webhook security, subscriptions, reconciliation, PCI DSS, KYC/AML | [claude-fintech-skills](https://github.com/Viprasol-Tech/claude-fintech-skills) |
 | 🇮🇳 **`india-stack`** | 7 | UPI, GST invoicing, GSTIN / PAN / Aadhaar validation, Aadhaar eKYC, Account Aggregator, RBI payment rules, DPDP | [claude-india-stack-skills](https://github.com/Viprasol-Tech/claude-india-stack-skills) |
 | 🎙️ **`voice-agents`** | 7 | Voice agent architecture, telephony, voice prompting, latency, testing, calling compliance, audio formats | [claude-voice-agent-skills](https://github.com/Viprasol-Tech/claude-voice-agent-skills) |

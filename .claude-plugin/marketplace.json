@@ -104,6 +104,18 @@
       }
     },
     {
+      "name": "freqtrade-lab",
+      "description": "Freqtrade bots on 2026.11: safe configs, interface v3 strategies without lookahead bias, callbacks and DCA, backtesting, bias checks and hyperopt, FreqAI, and a secure live bot.",
+      "category": "finance",
+      "homepage": "https://github.com/Viprasol-Tech/claude-freqtrade-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-freqtrade-skills",
+        "path": "plugins/freqtrade-lab",
+        "ref": "main"
+      }
+    },
+    {
       "name": "fintech-studio",
       "description": "8 skills: money maths, double-entry ledgers, Stripe / Razorpay / PayPal / Adyen payments, webhook security, subscriptions, reconciliation, PCI DSS scope and KYC/AML flows.",
       "category": "finance",
