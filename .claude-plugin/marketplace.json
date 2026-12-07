@@ -234,6 +234,18 @@
         "path": "plugins/whatsapp-business",
         "ref": "main"
       }
+    },
+    {
+      "name": "discord-bots",
+      "description": "Discord bots and apps on API v10: gateway, intents and sharding, slash commands and interactions, embeds and Components V2, permissions, rate limits, and the developer policy.",
+      "category": "development",
+      "homepage": "https://github.com/Viprasol-Tech/claude-discord-bot-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-discord-bot-skills",
+        "path": "plugins/discord-bots",
+        "ref": "main"
+      }
     }
   ]
 }
