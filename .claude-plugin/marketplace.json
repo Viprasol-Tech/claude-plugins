@@ -200,6 +200,18 @@
       }
     },
     {
+      "name": "execution-desk",
+      "description": "Trade execution and TCA: TWAP, VWAP, POV and Almgren-Chriss schedules, market impact, implementation shortfall and slippage, order types and venue rules, smart order routing, and best execution.",
+      "category": "finance",
+      "homepage": "https://github.com/Viprasol-Tech/claude-execution-tca-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-execution-tca-skills",
+        "path": "plugins/execution-desk",
+        "ref": "main"
+      }
+    },
+    {
       "name": "broker-apis",
       "description": "Connect trading bots to Interactive Brokers (TWS and Web API), Alpaca and Schwab as they work in late 2026: logins and tokens, order rules, rate limits with a pacing planner, and order reconciliation.",
       "category": "development",
