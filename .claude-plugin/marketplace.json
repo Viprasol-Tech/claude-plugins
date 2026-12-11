@@ -212,6 +212,18 @@
       }
     },
     {
+      "name": "risk-desk",
+      "description": "Trading and portfolio risk: VaR and Expected Shortfall, VaR backtests with the Basel traffic light, volatility and correlation, drawdowns and sizing, stress tests, and pre-trade controls and kill switches.",
+      "category": "finance",
+      "homepage": "https://github.com/Viprasol-Tech/claude-trading-risk-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "Viprasol-Tech/claude-trading-risk-skills",
+        "path": "plugins/risk-desk",
+        "ref": "main"
+      }
+    },
+    {
       "name": "broker-apis",
       "description": "Connect trading bots to Interactive Brokers (TWS and Web API), Alpaca and Schwab as they work in late 2026: logins and tokens, order rules, rate limits with a pacing planner, and order reconciliation.",
       "category": "development",
